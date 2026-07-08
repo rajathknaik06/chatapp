@@ -1,4 +1,4 @@
-# Python Chat Application using Sockets
+# Python Chat Application using Socket
 
 ## Project Title
 Python Chat Application using Socket Programming and Tkinter
